@@ -2,7 +2,15 @@
 
 [The Russian Poetry Machine](https://artisyou.ru/research/radar/poeticheskaya-mashina/) · 05.04 · Imagination
 
+**Short answer.** We do not yet know whether musicians can save a new motif directly from imagination and continue it the next day. Confidence in the 2036 forecast is low. The study involved familiar tunes and intracranial electrodes. The forecast requires new tunes and external sensors.
+
+**Scope.** Consider an adult musician travelling in Russia. This teaching example uses Russia to compare personal recording with access through public music schools. No school participation is assumed.
+
 ## 00. How did we imagine it?
+
+How can a musician keep a motif before it slips away? Beethoven wrote musical ideas down in notation. [Beethoven-Haus Bonn](https://internet.beethoven.de/pdf-sonderausstellung/Vom-Manuskript-zur-Interpretation-Brief-Guide.pdf#page=3) describes a sketchbook from summer 1800 and later pocket books for walks. The musician still had to choose the notes.
+
+**Related experiment.** Controlling sound illustrates a different capability.
 
 In 1965, Alvin Lucier composed [Music for Solo Performer](https://ressources.ircam.fr/en/work/music-for-solo-performer). Signals from the performer’s brain controlled devices that played percussion instruments.
 
@@ -15,6 +23,8 @@ A musician thinks of a melody while travelling. They can hum it into a voice rec
 This is a hypothetical situation. To establish the need, ask musicians when they lose an idea and why.
 
 ## 02. What can we do?
+
+Today musicians can hum a new motif and save it on a phone. [Apple’s guide](https://support.apple.com/guide/iphone/make-a-recording-iph4d2a39a3b/ios) describes recording musical ideas with Voice Memos. They can also write the notes without singing. Both methods require translating the idea into sound or notation.
 
 In [a study by Kwon and colleagues](https://pubmed.ncbi.nlm.nih.gov/42547451/), ten participants with epilepsy imagined familiar melodies. Electrodes inside the skull recorded signals from their brains.
 
@@ -38,6 +48,12 @@ Kurzweil was forecasting the popularity of a musical genre. That forecast cannot
 **Time horizon.** The radar uses 2036 as its target year. Current evidence is insufficient to say whether the device will be available by then.
 
 **Original forecast · teaching version 1.** By the 2036 review horizon, musicians could save a new motif without singing if external sensors can reconstruct imagined music. Compare the share recognised and continued the next day against voice recording. Revise the benefit claim if that share does not increase. Adoption timing is unknown.
+
+**Main scenario.** If a portable sensor captures a new motif without humming first, a musician can sketch even during a noisy journey. An early sign would be independent teams recovering recognisable new motifs outside clinics. Reconsider if motion destroys the result or only familiar phrases work.
+
+**Alternative scenario.** If a stable signal requires lengthy calibration in quiet surroundings, musicians keep taking notes in transit and reconstruct details in a studio. Early signs would be longer setup and more lost motifs outside the studio. Reconsider if independent trials on the move match studio quality without lengthy setup.
+
+**Strongest objection.** Musicians may recognise and continue a useful suggestion even when it differs from their idea. Test utility and fidelity separately. Immediately after recording, ask musicians to compare the output blindly with similar alternatives and report discrepancies. This measures perceived similarity. There is no independent copy of the original thought.
 
 **How to test the benefit**
 
@@ -63,9 +79,9 @@ F = fact and source. I = inference and rationale. H = hypothesis and test. G = g
 
 | Stage | Individual | Business | Government | World |
 |---|---|---|---|---|
-| 00. History | F · In 1965 the performer controlled percussion with brain signals [00]. | G · Who funded the installation? Check project archives. | G · Did public authorities require permission to record a performer’s brain activity in 1965? Check the law at the performance site and date. | G · How did performances vary across countries? Compare programmes. |
-| 01. Dream | H · Singing a motif is difficult. Check musicians’ diaries. | G · Which requests go unmet? Review recorder support tickets. | G · Who cannot use voice recording? Survey music students. | G · Where does tuning matter more than exact notes? Compare interviews across traditions. |
-| 02. Possibility | F · Participants imagined familiar melodies [02]. | G · Has a commercial device passed an independent test on new motifs? Request the protocol. | G · Under what conditions could a public clinic offer the test? Check the health authority’s criteria for access. | G · Has another country replicated the result? Search for independent studies. |
+| 00. History | F · Beethoven kept ideas in notation [00]. | G · Who paid for manuscript paper? Check accounts and correspondence. | G · Which public rules affected access to manuscript paper in Vienna around 1800? Check trade regulations. | G · How did travellers preserve motifs across countries? Compare dated manuscripts and diaries. |
+| 01. Dream | H · Singing a motif is difficult. Check musicians’ diaries. | G · Which requests go unmet? Review recorder support tickets. | G · Do adults who struggle to sing need access to non-vocal recording through public music schools? Compare requests and user interviews. | G · Where does tuning matter more than exact notes? Compare interviews across traditions. |
+| 02. Possibility | F · Musicians can hum a motif and save it on a phone [02]. | G · Has a commercial device passed an independent test on new motifs? Request the protocol. | G · Who can use public school equipment to capture motifs? Check access policies and fees. | G · Has another country replicated the result? Search for independent studies. |
 | 03. Scenario | H · More motifs can be continued the next day. Compare with voice recording. | H · Local processing costs more. Compare estimates. | G · Would public music schools need a new consent procedure to store signals? Compare education authority guidance before and after a pilot. | H · Moving the service to a country with stricter data transfer rules may require local processing. Compare the same recording workflow under both countries’ rules. |
 | 04. Ethics | H · Opting out could block access. Test the opt-out route. | G · Who pays for a leak? Review the contract. | G · Where can users appeal a deletion refusal? Check local procedures. | H · Musicians whose traditions are well represented in training data may save time while others spend longer correcting errors. Compare time saved against voice recording and correction time across groups. |
 
@@ -73,21 +89,26 @@ Coverage 20/20 · Relevance 20/20 · 2 facts, 0 inferences, 6 hypotheses, 12 gap
 
 ### Who will be affected, and how?
 
-| Perspective | Opportunity | Risk | Test |
-|---|---|---|---|
-| Individual | Save an idea without singing | Lose details | Does the musician recognise it the next day? |
-| Business | Offer offline recording | Higher device costs | What does local processing cost? |
-| Government | Protect the right to delete data | Third parties retain copies | Who verifies deletion? |
-| World | Local recording could keep signals within the country | Some communities may bear more correction work | Which groups save time relative to voice recording? |
+| Perspective | Current practice → change | Indicator | Evidence or gap | Opportunity | Risk | Test question |
+|---|---|---|---|---|---|---|
+| Individual | Humming → silent capture | Share continued next day | Recorder documented in [02], comparison pending | Recording in noise | Altered idea | Does the author recognise the intended phrase? |
+| Business | Audio recording → on-device signal processing | Cost per recording | Comparable estimates missing | Offline service | Higher prices | What does local processing cost? |
+| Government | School access unverified → possible lending | Share of requests met | Access rules and demand unknown | Access without buying | Waiting lists | Who failed to get a device and why? |
+| World | Local conditions vary → processing may move in-country | Correction time by group | No comparative trials here | No cross-border transfer | Unequal workloads | Who saves time relative to voice recording? |
+
+A possible conflict arises if musicians need low-cost offline recording while developers must cover local processing costs.
 
 ### Risk controls
 
 | Signal | Action and owner | Retest |
 |---|---|---|
 | Unrecognisable recording | Developer offers several local versions | Repeat next-day comparison |
+| Waiting lists grow | School revises loan periods | Compare refusal rates and waiting times |
 | Price excludes participants | Organiser offers rentals | Compare cost-related refusals |
 | Copies survive deletion | Operator disables transfer and audits storage | Delete test data and inspect backups |
 | One group spends longer on corrections | Developers test local variants with affected musicians | Compare time saved and correction time on new motifs across groups |
+
+**Limits.** Demand in Russia, school access and costs remain unverified. The comparison is a plan. Randomly assign motifs of similar length to methods and vary the order. Track attempts where the musician could not hum a motif separately.
 
 ### Review log
 

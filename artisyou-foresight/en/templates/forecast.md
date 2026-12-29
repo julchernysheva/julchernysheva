@@ -6,10 +6,18 @@ Author · Date · Version · Radar and sector ID
 
 How does the person do this today?
 
+**Short answer and confidence.** What is known, why, and what would change your assessment?
+
+- Who acts, in what setting, and which outcome stays constant across stages?
+- Territory and reason for selection · review horizon · adoption date if supported.
+- Strongest objection · what test could resolve it?
+
 ## 00. How did we imagine it?
 
 - Which work or project explored this idea? Identify the creator, date, scene and source.
 - What has become possible? What remains an idea?
+
+How did people achieve the same outcome before? Which historical example shows only a related capability?
 
 ## 01. What do we dream of today?
 
@@ -33,6 +41,8 @@ Which search terms did you use?
 
 Search log by language · technical term / everyday term / synonyms / completed searches / planned searches.
 
+What can a person do independently today? Distinguish current practice from a laboratory result.
+
 ## 03. How will we live?
 
 - What will the person be able to do? Under what conditions?
@@ -44,6 +54,13 @@ Search log by language · technical term / everyday term / synonyms / completed 
 **Original forecast · date and version.** By [date], a person will be able to [act] if [condition]. Compare [metric] across the new and current methods. Revise if [outcome].
 
 Test plan · participants, matched tasks, procedure and unit. Record actual results separately.
+
+Describe two paths if consequences differ. Explain if one is sufficient.
+
+| Scenario | Everyday change | Condition | Early sign | Reconsider if |
+|---|---|---|---|---|
+| Main | | | | |
+| Alternative | | | | |
 
 ## 04. We can create it. But should we?
 
@@ -93,6 +110,13 @@ Repeat for every sector. Summarise each of the four perspectives below.
 
 For each perspective, give one opportunity, one risk and one question to test. Distinguish evidence from assumptions. Identify conflicting interests. A source from another country alone does not establish that the result will transfer.
 
+| Perspective | Current practice → change | Indicator | Evidence or gap | Opportunity | Risk | Test question |
+|---|---|---|---|---|---|---|
+| Individual | | | | | | |
+| Business | | | | | | |
+| Government | | | | | | |
+| World | | | | | | |
+
 ## Review log
 
 Keep the original forecast. Add one row for each review.
@@ -112,3 +136,5 @@ Score coverage and relevance separately. Identify the stage, perspective and rea
 Relevance __/20 · Stage and perspective / error / correction / remaining gaps.
 
 Date conceived (if known) · First documented version and source · Review date.
+
+**Whole-study check.** Match the action across stages 00, 02 and 03. Check territory, answer, confidence, objection, scenario branches and all four summaries. List omissions separately even when matrix coverage is complete.
