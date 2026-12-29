@@ -29,11 +29,15 @@ In 1999, Ray Kurzweil predicted that interactive music driven by brain signals w
 
 Kurzweil was forecasting the popularity of a musical genre. That forecast cannot tell us when a device will be able to record imagined melodies.
 
+**Search vocabulary for the next review.** Planned queries · RU «музыкальное воображение», «запись мелодии из головы», «декодирование воображаемой музыки» · EN “musical imagery”, “record a tune in my head”, “imagined melody decoding”.
+
 ## 03. How will we live?
 
 **Scenario.** A musician turns on a device, imagines a melody and listens to the result. They save the passage they want and delete the original brain signal recording.
 
 **Time horizon.** The radar uses 2036 as its target year. Current evidence is insufficient to say whether the device will be available by then.
+
+**Original forecast · teaching version 1.** By the 2036 review horizon, musicians could save a new motif without singing if external sensors can reconstruct imagined music. Compare the share recognised and continued the next day against voice recording. Revise the benefit claim if that share does not increase. Adoption timing is unknown.
 
 **How to test the benefit**
 
@@ -53,6 +57,20 @@ If the device does not improve the result, reconsider its value for this task. T
 
 **What would be hard to undo?** If the service has shared copies with third parties, deleting the local recording may be insufficient. Before involving participants, use test data to check whether the device can save a melody without transmitting the raw recording.
 
+### 5 × 4 check · sector 05.04
+
+F = fact and source. I = inference and rationale. H = hypothesis and test. G = gap, question and way to answer it. [00] and [02] refer to sources in those stages.
+
+| Stage | Individual | Business | Government | World |
+|---|---|---|---|---|
+| 00. History | F · In 1965 the performer controlled percussion with brain signals [00]. | G · Who funded the installation? Check project archives. | G · Which venue rules applied? Request the 1965 regulations. | G · How did performances vary across countries? Compare programmes. |
+| 01. Dream | H · Singing a motif is difficult. Check musicians’ diaries. | G · Which requests go unmet? Review recorder support tickets. | G · Who cannot use voice recording? Survey music students. | G · Where does tuning matter more than exact notes? Compare interviews across traditions. |
+| 02. Possibility | F · Participants imagined familiar melodies [02]. | G · Has a commercial device passed an independent test on new motifs? Request the protocol. | G · Is testing available outside clinics? Check eligibility rules. | G · Has another country replicated the result? Search for independent studies. |
+| 03. Scenario | H · More motifs can be continued the next day. Compare with voice recording. | H · Local processing costs more. Compare estimates. | G · How would school storage rules change? Compare policies before and after a pilot. | H · Tuning affects accuracy. Compare errors across traditions. |
+| 04. Ethics | H · Opting out could block access. Test the opt-out route. | G · Who pays for a leak? Review the contract. | G · Where can users appeal a deletion refusal? Check local procedures. | H · Rare intervals incur more errors. Compare groups. |
+
+Coverage 20/20 · 2 facts, 0 inferences, 6 hypotheses, 12 gaps. All perspectives covered. Benefit remains unproven.
+
 ### Who will be affected, and how?
 
 | Perspective | Opportunity | Risk | Test |
@@ -61,6 +79,21 @@ If the device does not improve the result, reconsider its value for this task. T
 | Business | Offer offline recording | Higher device costs | What does local processing cost? |
 | Government | Protect the right to delete data | Third parties retain copies | Who verifies deletion? |
 | World | Compare musical traditions | Distort unfamiliar intervals | Does the model preserve intervals across tuning systems? |
+
+### Risk controls
+
+| Signal | Action and owner | Retest |
+|---|---|---|
+| Unrecognisable recording | Developer offers several local versions | Repeat next-day comparison |
+| Price excludes participants | Organiser offers rentals | Compare cost-related refusals |
+| Copies survive deletion | Operator disables transfer and audits storage | Delete test data and inspect backups |
+| Unequal errors across tunings | Team expands tests with musicians | Retest on new motifs in each group |
+
+### Review log
+
+| Date | New evidence | Decision and reason | Next review |
+|---|---|---|---|
+| Original date unavailable | No reassessment yet | Keep as hypothesis. Familiar tunes do not test novel motifs | When an independent study tests new motifs with external sensors |
 
 **A new dream.** How could musicians keep the passage they want and immediately delete the underlying brain signals?
 

@@ -31,6 +31,8 @@ Which search terms did you use?
 - Are there corrections or retraction notices?
 - Which earlier forecast can you check? What happened by its target date?
 
+Search log by language · technical term / everyday term / synonyms / completed searches / planned searches.
+
 ## 03. How will we live?
 
 - What will the person be able to do? Under what conditions?
@@ -38,6 +40,10 @@ Which search terms did you use?
 - What will the machine do? What will the person decide?
 - Which alternative will you use for comparison?
 - What will you measure? What result would lead you to revise the forecast?
+
+**Original forecast · date and version.** By [date], a person will be able to [act] if [condition]. Compare [metric] across the new and current methods. Revise if [outcome].
+
+Test plan · participants, matched tasks, procedure and unit. Record actual results separately.
 
 ## 04. We can create it. But should we?
 
@@ -53,6 +59,10 @@ Which search terms did you use?
 - How can a person opt out or challenge a decision?
 - Which changes are irreversible? How can we reduce the risk in advance?
 
+| Risk and affected group | Warning sign | Owner and mitigation | Test of mitigation |
+|---|---|---|---|
+| | | | |
+
 **A new dream.** What will people still need if the forecast comes true?
 
 ## Who will be affected, and how?
@@ -67,6 +77,20 @@ Examine the same activity from four perspectives at each stage. Use these 20 que
 | 03. Scenario | How will daily life change? | How will contracts, labour and costs change? | How will services and rules change? | What happens when another country adopts the practice? |
 | 04. Ethics | What do I lose if I opt out? | Who is accountable and pays for harm? | Where can people appeal? | How are benefits and risks shared across communities? |
 
+### Sector answers · [ID]
+
+F = fact and source. I = inference and rationale. H = hypothesis and test. G = gap, question and way to answer it.
+
+| Stage | Individual | Business | Government | World |
+|---|---|---|---|---|
+| 00. History | … | … | … | … |
+| 01. Dream | … | … | … | … |
+| 02. Possibility | … | … | … | … |
+| 03. Scenario | … | … | … | … |
+| 04. Ethics | … | … | … | … |
+
+Repeat for every sector. Summarise each of the four perspectives below.
+
 For each perspective, give one opportunity, one risk and one question to test. Distinguish evidence from assumptions. Identify conflicting interests. A source from another country alone does not establish that the result will transfer.
 
 ## Review log
@@ -76,3 +100,7 @@ Keep the original forecast. Add one row for each review.
 | Date | New evidence and link | Decision and reason | Next review |
 |---|---|---|---|
 | | | | |
+
+**Check each sector.** Four perspectives per stage and five stages per perspective. Exclude blanks, prompts and duplicates. Below 20, list missing coordinates and mark incomplete. Check terminology, evidence, forecast, test, mitigations, log and next question.
+
+Coverage __/20 · F __ · I __ · H __ · G __ · Missing cells __
