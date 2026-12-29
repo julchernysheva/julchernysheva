@@ -18,9 +18,31 @@ Title · horizon and status · change · mechanism · blind spot · everyday sce
 
 ## Research notes
 
-Forecast corpus and consensus · past misses · competing hypotheses · selection criteria · adoption path, demand, funding, infrastructure and policy.
+### CONSENSUS · What do others predict?
 
-Historical context 00. How did people act, who paid, which rules applied and how did practices vary? Keep these observations outside the 16 answers.
+Log search dates, queries, geography, horizon and eligibility rules. Rank by primary evidence, transparent methods and relevance. Merge reports derived from the same study. Count independent forecasts supporting the claim / comparable forecasts. An empty set gives no frequency. Record disagreements, shared assumptions and sample limits. Frequency is not probability.
+
+| Institution, link and date | Horizon and claim | Quality and independence | Decision and reason |
+|---|---|---|---||
+| … |   |   |   |
+
+### HINDSIGHT · Where were we wrong?
+
+Compare a dated prediction with evidence as of the review date. Identify a surprise and a possible reason for missing it. Leave future deadlines open.
+
+| Prediction and deadline | Observation and source | Met, partial, missed or pending | Omission, cause and lesson |
+|---|---|---|---||
+| … |   |   |   |
+
+### BLIND SPOT · What are we overlooking?
+
+Collect weak signals and unexpected discoveries. Include an improved existing approach. Rank alternatives by evidence, readiness, funding, feasibility, cultural impact and testability. Explain the choice and strongest objection. Novelty remains hypothetical without a baseline.
+
+| Alternative | Signal and source | Difference from consensus | Reasons and rank | Falsifier |
+|---|---|---|---|---||
+| Existing approach |   |   |   |   |
+| … |   |   |   |   |
+| … |   |   |   |   |
 
 ## 00. History. How did we imagine it?
 
@@ -28,6 +50,17 @@ Historical context 00. How did people act, who paid, which rules applied and how
 - What has become possible? What remains an idea?
 
 How did people achieve the same outcome before? Which historical example shows only a related capability?
+
+### History check · 00
+
+Give a source or a precise gap and verification plan for each answer. Count separately from the matrix. Coverage __/4.
+
+| Question | Answer and source | Gap and test |
+|---|---|---||
+| How did people do it? |   |   |
+| Who paid? |   |   |
+| Which rules applied? |   |   |
+| How did local practices vary? |   |   |
 
 ## 01. Dream. What do we dream of?
 
@@ -111,6 +144,22 @@ Scores describe whole domains. Do not multiply them or convert them into a proba
 | World | How would dependencies between countries and access to new capabilities change? | |
 
 Checked __/10 domains and __/4 perspectives. Sheets and sums verified __. Send two scenarios to 03 __. Send risk and affected group to 04 __. Score separately from 16/16.
+
+### 02 · From trials to adoption
+
+Review A–H in the [10 × 8 matrix and scoring notes](../../references/multiplier/sectors.md) from Gazprombank, Technology Foresight 2040, pp. 57–58, 97–98. Explain inclusion and exclusion. Record coordinate, score, mechanism and case evidence or gap for relevant links. Compare technology bundles and identify the indispensable component. A sector score cannot establish a project outcome.
+
+Complete for research and pilot, then broad access. Give year, currency, geography, source and market boundary. Separate observations from estimates. Supply a test for missing data.
+
+| Factor | Baseline and source | Transition and timing | Indicator or gap |
+|---|---|---|---||
+| Demand and payer |   |   |   |
+| Market size, forecast and CAGR |   |   |   |
+| Public and private investment |   |   |   |
+| Price and required cost reduction |   |   |   |
+| Infrastructure and rules |   |   |   |
+| Displaced tools, occupations and tasks |   |   |   |
+| Scaling barrier and access signal |   |   |   |
 
 ## 03. Future. How will we live?
 
@@ -241,5 +290,13 @@ Relevance __/16 · Stage and perspective / error / correction / remaining gaps.
 Date conceived (if known) · First documented version and source · Review date.
 
 **Whole-study check.** Match the action across stages 00, 02 and 03. Check territory, answer, confidence, objection, scenario branches and all four summaries. List omissions separately even when matrix coverage is complete.
+
+### Three independent checks
+
+1. **Coverage.** History __/4, matrix and relevance __/16 each, 02 + __/6, 02 × __/10 and __/4, sectors __/8, each 04 − path __/8 and __/4. List unfinished work on the corpus, earlier predictions, alternatives and adoption.
+2. **Evidence.** Give direct evidence, limits of transfer, independent replication, confidence and a test that could change the main conclusion.
+3. **Originality.** State the difference from the closest forecast and how to test it. Without a comparable corpus, novelty is unestablished.
+
+A missing answer without a plan leaves the analysis incomplete. Coverage cannot validate the forecast. Include a linked scientific basis, limitation and novelty status in the public card.
 
 ## ↻ What will we dream of next?

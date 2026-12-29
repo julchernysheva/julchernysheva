@@ -12,7 +12,21 @@
 
 Imagining and performing music could become independent skills. Authorship could become contested at the first sketch.
 
+**Scientific basis.** [Kwon and colleagues](https://pubmed.ncbi.nlm.nih.gov/42547451/) recovered contours of familiar melodies. This does not establish capture of a new tune in motion. Forecast novelty is unverified.
+
 **Research notes.** Compare an improved recorder, studio reconstruction and portable capture. The last offers the greatest change in independence but has weaker support. This is a research choice, not a likelihood ranking. A possible blind spot is the gap between faithful capture and convincing co-authorship. The forecast corpus is insufficient to establish consensus. Stable signals, portable power and field trials are needed. Demand, funding and access remain open.
+
+### CONSENSUS · What can we compare?
+
+This teaching sample includes one secondary review of neural interfaces, Gazprombank, Technology Foresight 2040, p. 73. Troyer’s 2011 essay sets no deadline. The studies in 02 test components. None independently forecasts recording a new tune in motion with external sensors by 2036. No comparable forecasts in this sample means frequency is unknown. Next search 2020–2026 research institute forecasts for “musical imagery decoding forecast” and “нейроинтерфейс запись воображаемой музыки прогноз”, removing duplicates and clinical tasks.
+
+### HINDSIGHT · What proved harder?
+
+On p. 73 Gazprombank compares the 2002 NBIC/NSF clinical expectation for 2022 with limited trials. This suggests partial progress in an adjacent task, pending a check of the original wording. TechCast’s 2033 horizon is still open. One easily missed distinction is that recognition of a preset tune and recording an original tune require different tests. Confusing recognition with free choice could skew the forecast.
+
+### BLIND SPOT · What should we test first?
+
+By proximity to existing practice, an improved recorder ranks first, studio reconstruction second and portable capture third. A recorder requires performance, a studio controls interference and motion adds uncertainty. Portable capture is the most revealing test of autonomy. If musicians recognise a plausible suggestion as often as their own motif, authorship remains uncertain. Funding is unknown.
 
 ## 00. History. How did we imagine it?
 
@@ -25,6 +39,8 @@ In 1965, Alvin Lucier composed [Music for Solo Performer](https://ressources.irc
 The performer could shape the sound. One question remained. Could a system reconstruct the specific melody the performer imagined?
 
 **A vision of direct recording.** On 23 September 2011, musician [Scott Troyer](https://scotttroyer.com/2011/09/future-music-debate-beyond-analog-vs-digital/) imagined a composer hearing an orchestra internally and sending the result to a recorder as audio or notation in *Future Music Debate: Beyond Analog vs. Digital*. Beethoven wrote notes himself. Lucier used brain activity to trigger sounds. Troyer imagined the machine transcribing what the composer heard internally. His essay set no deadline and reported no trial.
+
+**00 · Coverage 4/4.** One fact and three open questions. Beethoven used sketchbooks. Who paid for manuscript paper? Check receipts and correspondence. Which rules affected access in Vienna around 1800? Review trade regulations. How did travellers record tunes across countries? Compare dated pocket sketchbooks from different archives.
 
 ## 01. Dream. What do we dream of?
 
@@ -140,6 +156,12 @@ Scores describe whole domains. Do not multiply them or convert them into a proba
 
 **02 × check.** Two sheets, 10/10 domains screened, five selected, 4/4 perspectives. Both totals equal 318. Stage 03 depends on stable capture in motion. Test portable use if feasible and the studio scenario otherwise. Stage 04 asks who bears errors and who can delete raw signals. This check is separate from the sixteen questions.
 
+### 02 · Sectors and access
+
+[Gazprombank, pp. 57–58, 97–98](../../references/multiplier/sectors.md). Screened 8/8 sectors. A music school involves education and work (1 → G, AI, 5), while storing recordings involves data governance (7 → H, connectivity, 4). These scores refer to 2040. For 2036 test editing time and deletion separately. Industry, health, energy, transport, agriculture and defence lie outside the practice studied. Travel is a test condition.
+
+The studio combines sensors and a model. Portable use also requires stable contact and battery power. Without a usable signal in motion the studio remains the fallback. Before a pilot compare diaries of lost tunes, willingness to pay and cost per session against a recorder. For lending, request access policies, school budgets and supplier quotes. Separate private funding from public procurement. Market size, CAGR and required price cuts are unknown. Seek comparable sales of these devices over several years. The broader neural interface market cannot substitute. Track repeat use without technicians and manual transcription time. Saving time on a task does not establish job loss.
+
 ## 03. Future. How will we live?
 
 **Scenario.** A musician turns on a device, imagines a melody and listens to the result. They save the passage they want and delete the original brain signal recording.
@@ -249,6 +271,12 @@ A possible conflict arises if musicians need low-cost offline recording while de
 | 2026-12-29 | [Troyer](https://scotttroyer.com/2011/09/future-music-debate-beyond-analog-vs-digital/), [Pinegger](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181584), [Marion](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.673401/full) | Clarify scope. The vision has no deadline and laboratory tasks differ from capturing a novel motif. | When an independent study compares the device with voice recording in transit |
 
 **Next cycle.** Suppose musicians can already save a motif on the move. They now want to convey how the phrase should sound to another performer.
+
+### Three independent checks
+
+- **Coverage.** History 4/4 and matrix 16/16 addressed. The forecast search and adoption assessment remain incomplete.
+- **Evidence.** Low confidence. No independent replication of recording an original tune in motion. Reassess after reproducible gains over a recorder in a blinded comparison.
+- **Originality.** Troyer already imagined direct recording. The proposed test asks whether the author can distinguish their own phrase from model additions the next day. Priority is unestablished.
 
 ### ↻ What will we dream of next?
 

@@ -64,3 +64,7 @@ In the separate Designing the Future section, participants ask what they want an
 - [Assessing consequences and ethical questions](https://github.com/aberner6/designingEthicalFutures)
 - [Checking sources and forecast timelines](https://github.com/envisioning/foresight-skill)
 - [Archive of past forecasts and their outcomes](https://github.com/envisioning/hindsight)
+
+### How we assess a forecast
+
+Compare independent forecasts, past misses and competing hypotheses. Check history separately (4/4). At stage 02 examine technology bundles, [eight sectors](../references/multiplier/sectors.md) and the path from trials to access. Assess coverage, evidence and originality independently.

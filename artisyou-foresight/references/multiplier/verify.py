@@ -28,3 +28,15 @@ for row in rows[10:]:
     require(sum(r[i] for r in matrix) == int(row[4]), "incoming " + row[0])
 require(sum(map(sum, matrix)) == 318, "total")
 print("2 source files verified, 90 directed links, 20 indices, totals 318/318")
+
+sector = [[int(v) for v in line.strip("|").split("|")]
+          for line in (base / "sectors.md").read_text().splitlines()
+          if re.match(r"^\| \d+ ", line)]
+require(len(sector)==10, "sector rows")
+for i, row in enumerate(sector):
+    require(len(row)==10 and row[0]==i+1 and all(1<=n<=5 for n in row[1:9]), "sector scale")
+    require(sum(row[1:9])==row[-1]==[38,27,32,34,28,30,36,27,32,28][i], "sector row total")
+totals=[sum(row[j] for row in sector) for j in range(1,9)]
+require(totals==[41,37,43,42,37,46,31,35] and sum(totals)==312, "sector totals")
+require("| Σ | " + " | ".join(map(str,totals+[312])) + " |" in (base/"sectors.md").read_text(), "printed totals")
+print("80 sector scores, 18 indices, totals 312/312")
