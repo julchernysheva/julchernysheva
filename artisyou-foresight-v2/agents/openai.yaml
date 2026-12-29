@@ -1,0 +1,6 @@
+interface:
+  display_name: "ART.IS.YOU Foresight 2.0"
+  short_description: "Проверка прогноза о будущих возможностях человека"
+  default_prompt: "Примени $artisyou-foresight-v2 к одному сектору. Проверь основания и покажи текст карточки отдельно от исследования."
+policy:
+  allow_implicit_invocation: false
