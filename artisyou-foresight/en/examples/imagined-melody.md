@@ -16,9 +16,9 @@ This is a hypothetical situation. To establish the need, ask musicians when they
 
 ## 02. What can we do?
 
-In [a study by Kwon and colleagues](https://pubmed.ncbi.nlm.nih.gov/42547451/), ten participants imagined familiar melodies. Electrodes inside the skull recorded signals from their brains.
+In [a study by Kwon and colleagues](https://pubmed.ncbi.nlm.nih.gov/42547451/), ten participants with epilepsy imagined familiar melodies. Electrodes inside the skull recorded signals from their brains.
 
-The researchers used these signals to reconstruct the rise and fall of the melody. Individual notes were harder to identify accurately.
+The researchers decoded relative pitch above chance, with modest accuracy for individual notes. Combining successive estimates recovered the melodic contour. The study appeared in August 2026.
 
 Two questions remain.
 
@@ -45,7 +45,7 @@ Kurzweil was forecasting the popularity of a musical genre. That forecast cannot
 2. The next day, ask them to listen to each recording and continue the melody.
 3. For each method, calculate the proportion of melodies the musicians recognise and can continue.
 
-If the device does not improve the result, reconsider its value for this task. This test has yet to take place.
+If the device does not improve the result, reconsider its value for this task. This example proposes a test and reports no results from it.
 
 ## 04. We can create it. But should we?
 
@@ -63,13 +63,13 @@ F = fact and source. I = inference and rationale. H = hypothesis and test. G = g
 
 | Stage | Individual | Business | Government | World |
 |---|---|---|---|---|
-| 00. History | F · In 1965 the performer controlled percussion with brain signals [00]. | G · Who funded the installation? Check project archives. | G · Which venue rules applied? Request the 1965 regulations. | G · How did performances vary across countries? Compare programmes. |
+| 00. History | F · In 1965 the performer controlled percussion with brain signals [00]. | G · Who funded the installation? Check project archives. | G · Did public authorities require permission to record a performer’s brain activity in 1965? Check the law at the performance site and date. | G · How did performances vary across countries? Compare programmes. |
 | 01. Dream | H · Singing a motif is difficult. Check musicians’ diaries. | G · Which requests go unmet? Review recorder support tickets. | G · Who cannot use voice recording? Survey music students. | G · Where does tuning matter more than exact notes? Compare interviews across traditions. |
-| 02. Possibility | F · Participants imagined familiar melodies [02]. | G · Has a commercial device passed an independent test on new motifs? Request the protocol. | G · Is testing available outside clinics? Check eligibility rules. | G · Has another country replicated the result? Search for independent studies. |
-| 03. Scenario | H · More motifs can be continued the next day. Compare with voice recording. | H · Local processing costs more. Compare estimates. | G · How would school storage rules change? Compare policies before and after a pilot. | H · Tuning affects accuracy. Compare errors across traditions. |
-| 04. Ethics | H · Opting out could block access. Test the opt-out route. | G · Who pays for a leak? Review the contract. | G · Where can users appeal a deletion refusal? Check local procedures. | H · Rare intervals incur more errors. Compare groups. |
+| 02. Possibility | F · Participants imagined familiar melodies [02]. | G · Has a commercial device passed an independent test on new motifs? Request the protocol. | G · Under what conditions could a public clinic offer the test? Check the health authority’s criteria for access. | G · Has another country replicated the result? Search for independent studies. |
+| 03. Scenario | H · More motifs can be continued the next day. Compare with voice recording. | H · Local processing costs more. Compare estimates. | G · Would public music schools need a new consent procedure to store signals? Compare education authority guidance before and after a pilot. | H · Moving the service to a country with stricter data transfer rules may require local processing. Compare the same recording workflow under both countries’ rules. |
+| 04. Ethics | H · Opting out could block access. Test the opt-out route. | G · Who pays for a leak? Review the contract. | G · Where can users appeal a deletion refusal? Check local procedures. | H · Musicians whose traditions are well represented in training data may save time while others spend longer correcting errors. Compare time saved against voice recording and correction time across groups. |
 
-Coverage 20/20 · 2 facts, 0 inferences, 6 hypotheses, 12 gaps. All perspectives covered. Benefit remains unproven.
+Coverage 20/20 · Relevance 20/20 · 2 facts, 0 inferences, 6 hypotheses, 12 gaps. The benefit remains unproven.
 
 ### Who will be affected, and how?
 
@@ -78,7 +78,7 @@ Coverage 20/20 · 2 facts, 0 inferences, 6 hypotheses, 12 gaps. All perspectives
 | Individual | Save an idea without singing | Lose details | Does the musician recognise it the next day? |
 | Business | Offer offline recording | Higher device costs | What does local processing cost? |
 | Government | Protect the right to delete data | Third parties retain copies | Who verifies deletion? |
-| World | Compare musical traditions | Distort unfamiliar intervals | Does the model preserve intervals across tuning systems? |
+| World | Local recording could keep signals within the country | Some communities may bear more correction work | Which groups save time relative to voice recording? |
 
 ### Risk controls
 
@@ -87,13 +87,14 @@ Coverage 20/20 · 2 facts, 0 inferences, 6 hypotheses, 12 gaps. All perspectives
 | Unrecognisable recording | Developer offers several local versions | Repeat next-day comparison |
 | Price excludes participants | Organiser offers rentals | Compare cost-related refusals |
 | Copies survive deletion | Operator disables transfer and audits storage | Delete test data and inspect backups |
-| Unequal errors across tunings | Team expands tests with musicians | Retest on new motifs in each group |
+| One group spends longer on corrections | Developers test local variants with affected musicians | Compare time saved and correction time on new motifs across groups |
 
 ### Review log
 
 | Date | New evidence | Decision and reason | Next review |
 |---|---|---|---|
-| Original date unavailable | No reassessment yet | Keep as hypothesis. Familiar tunes do not test novel motifs | When an independent study tests new motifs with external sensors |
+| 2026-12-29 | [Version 1](https://github.com/julchernysheva/julchernysheva/blob/d36699526af3c32bac9a9bd4b80dfe4961985536/artisyou-foresight/en/examples/imagined-melody.md) | Publication date of this formulation. Date of conception unknown. | Check the scope of the evidence |
+| 2026-12-29 | [Kwon et al., 2026](https://doi.org/10.1523/ENEURO.0289-25.2026) reviewed | Retain as a hypothesis. Intracranial recordings of familiar melodies do not establish the proposed use. | When an independent study tests new motifs with external sensors |
 
 **A new dream.** How could musicians keep the passage they want and immediately delete the underlying brain signals?
 

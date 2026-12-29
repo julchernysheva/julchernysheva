@@ -104,3 +104,11 @@ Keep the original forecast. Add one row for each review.
 **Check each sector.** Four perspectives per stage and five stages per perspective. Exclude blanks, prompts and duplicates. Below 20, list missing coordinates and mark incomplete. Check terminology, evidence, forecast, test, mitigations, log and next question.
 
 Coverage __/20 · F __ · I __ · H __ · G __ · Missing cells __
+
+**Meaning check.** Match each answer to its stage and perspective. Keep the action constant and distinguish stakeholders’ interests. For government, identify a public rule, service or power. For the world, examine transfer to another country at stage 03 and who benefits and bears risk at stage 04. One source may support distinct answers. Count a repeated claim only once.
+
+Score coverage and relevance separately. Identify the stage, perspective and reason for each mismatch. Revise the answer or specify a gap and a way to investigate it. Recount both scores. The assessment is incomplete if either score is below 20/20. A relevant gap with a verification plan counts as addressed but remains an evidence gap.
+
+Relevance __/20 · Stage and perspective / error / correction / remaining gaps.
+
+Date conceived (if known) · First documented version and source · Review date.
