@@ -3,24 +3,67 @@ import json, sys
 from pathlib import Path
 fields='question scene baseline sources base mechanism1 mechanism2 chain action removal gap counterevidence horizon comparison falsifier impact ethics'.split()
 zones=('ближняя','промежуточная','красная','не определена')
+parts=('base','mechanism1','mechanism2')
+def norm(v):
+    return ''.join(c for c in v.casefold() if c.isalnum()) if isinstance(v,str) else ''
+
+def gate(row):
+    decisions=row.get('necessity')
+    if not isinstance(decisions,dict):
+        decisions={}
+    missing=[]
+    seen=set()
+    for key in parts:
+        name=norm(row.get(key))
+        if not name:
+            missing.append(key)
+        elif name in seen:
+            return 'отклонить',['дублирование '+key]
+        seen.add(name)
+        entry=decisions.get(key)
+        if not isinstance(entry,dict):
+            entry={}
+        if entry.get('status')=='replaceable':
+            return 'отклонить',[key]
+        if entry.get('status')!='required' or not norm(entry.get('reason')):
+            missing.append('necessity.'+key)
+    return ('доработать',missing) if missing else ('перейти к прогнозу',[])
+
 def check(row):
     missing=[k for k in fields if not isinstance(row.get(k),str) or not row[k].strip()]
     if row.get('zone') not in zones:
         missing.append('zone')
     if row.get('misrepresented') or row.get('already_possible') or row.get('wrong_question'):
         return 'отклонить',missing
+    status,issues=gate(row)
+    if issues:
+        return status,issues+missing
     return ('доработать' if missing else 'проверить вручную'),missing
 def test():
     row={k:'example' for k in fields}
     row['zone']='красная'
+    row.update({key:key for key in parts})
+    row['necessity']={key:dict(status='required',reason='loss '+key) for key in parts}
     cases=[(dict(row,zone=z),'проверить вручную') for z in zones]
     cases += [(dict(row,**{k:''}),'доработать') for k in fields+['zone']]
     cases += [(dict(row,**{k:True}),'отклонить') for k in ('wrong_question','misrepresented','already_possible')]
+    cases.append((dict(row,mechanism2=' MECHANISM1! '),'отклонить'))
+    cases.append((dict(row,necessity=None),'доработать'))
+    for key in parts:
+        for state,why,expected in [('replaceable','same','отклонить'),('unknown','unclear','доработать'),('required',' ','доработать')]:
+            decision={**row['necessity'],key:dict(status=state,reason=why)}
+            cases.append((dict(row,necessity=decision),expected))
     for record,result in cases:
         if check(record)[0]!=result: raise ValueError(record)
     print(len(cases),'checks passed')
 if __name__=='__main__':
     if len(sys.argv)==1: test()
     else:
-        for record in json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')):
-            print(record.get('zone'),*check(record))
+        preflight=sys.argv[1]=='--gate'
+        records=json.loads(Path(sys.argv[-1]).read_text(encoding='utf-8'))
+        stop=not records
+        for record in records:
+            status,issues=(gate if preflight else check)(record)
+            print(record.get('question',''),status,issues)
+            stop |= status in ('отклонить','доработать')
+        sys.exit(int(stop))
