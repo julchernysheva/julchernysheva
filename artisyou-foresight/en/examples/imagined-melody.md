@@ -14,6 +14,8 @@ Imagining and performing music could become independent skills. Authorship could
 
 **Scientific basis.** [Kwon and colleagues](https://pubmed.ncbi.nlm.nih.gov/42547451/) recovered contours of familiar melodies. This does not establish capture of a new tune in motion. Forecast novelty is unverified.
 
+**Ethical conclusion.** Continue research with synthetic data. Control over copies of personal recordings has yet to be demonstrated.
+
 **Research notes.** Compare an improved recorder, studio reconstruction and portable capture. The last offers the greatest change in independence but has weaker support. This is a research choice, not a likelihood ranking. A possible blind spot is the gap between faithful capture and convincing co-authorship. The forecast corpus is insufficient to establish consensus. Stable signals, portable power and field trials are needed. Demand, funding and access remain open.
 
 ### CONSENSUS · What can we compare?
@@ -226,6 +228,15 @@ Use the same 2036 horizon. In Russia, an adult musician wants to save a motif in
 
 **04 − IMPACT coverage.** Deployment — 8/8 and 4/4. No development — 8/8 and 4/4. Resource measurements, long-term skill data and direct musician feedback are missing. We cannot yet rank the scenarios by harm.
 
+### Ethical conclusion · Should we?
+
+1. The organiser would decide whether the test setup is ready. Musicians would decide separately on participation and sharing.
+2. Authors could preserve tunes without singing but would bear correction time. Schools might bear equipment costs.
+3. Compare a local notation editor without sensors. It avoids singing but requires manual input.
+4. Preserve the ability to identify model additions, decline participation and retain ordinary tools.
+
+**4/4. Continue research.** Abandoning development could leave a barrier for people who find singing difficult. Using personal recordings now risks loss of control. The proposed operator should test export, labelling and deletion with synthetic data. Stop for unexpected transmission or retained copies. Reconsider human participation after independent review and discussion with musicians.
+
 ### 4 × 4 check · sector 05.04
 
 F = fact, H = hypothesis, G = gap. [02] refers to the sources in stage 02.
@@ -271,6 +282,18 @@ A possible conflict arises if musicians need low-cost offline recording while de
 | 2026-12-29 | [Troyer](https://scotttroyer.com/2011/09/future-music-debate-beyond-analog-vs-digital/), [Pinegger](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181584), [Marion](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.673401/full) | Clarify scope. The vision has no deadline and laboratory tasks differ from capturing a novel motif. | When an independent study compares the device with voice recording in transit |
 
 **Next cycle.** Suppose musicians can already save a motif on the move. They now want to convey how the phrase should sound to another performer.
+
+### Why might we be wrong?
+
+1. 2036 is a review horizon. Check clinical delays in HINDSIGHT against primary records before estimating availability.
+2. Marion and Kwon in 02 tested different tasks. Check whether the effect disappears with unfamiliar tunes.
+3. Transfer across traditions is unproven. Compare judgements from musicians across Russian regions.
+4. Group the signals in 02 by sensor or by task, recognition versus reconstruction. Retain Pinegger’s interface study for control, excluding it from direct recording evidence.
+5. Independent review is unconfirmed. A musician might object that the model composes the tune. Test against decoys under blinded conditions.
+6. If vendor support suddenly ends, test access to local exports. Fall back to manual notation if unavailable.
+7. Model training alone cannot resolve motion artefacts. Compare still and moving conditions before assessing equipment access and school rules.
+
+Coverage 7/7. Tests and independent review remain open. Confidence remains low.
 
 ### Three independent checks
 

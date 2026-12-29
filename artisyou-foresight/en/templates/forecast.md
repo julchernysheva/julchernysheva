@@ -236,6 +236,25 @@ Answer questions 1–8 for each scenario. Cover immediate and generational effec
 Deployment __/8 questions, __/4 perspectives. No development __/8 questions, __/4 perspectives. Gaps __. Conditions for use __. Stop if __. Count separately from 4 × 4 and 02 ×.
 
 
+### Ethical conclusion · Should we?
+
+After comparing both scenarios, answer four additional questions per sector.
+
+1. Who has the authority to decide? What must the individual decide separately?
+2. Who benefits and who bears the costs?
+3. Is there a safer way to fulfil the same dream?
+4. What are we unwilling to lose even to fulfil that dream?
+
+Choose one ART.IS.YOU ethical judgement for a specified action and scale.
+
+- **Proceed** when benefits are supported and residual risks are acceptable to those affected.
+- **Proceed under conditions** when specific safeguards can be verified before starting.
+- **Continue research** when a safe next test is defined but deployment lacks evidence.
+- **Decline** when harm is unacceptable or a safer alternative meets the same need more reliably.
+- **Decision pending** when consequences cannot yet be compared. Identify missing voices or data.
+
+Record the decision, reasons covering both paths, the boundary that must not be crossed, reviewer, stopping rule and review trigger. Include the decision and main reason in the public card. Count these questions __/4 separately from both 8/8 checks and the main matrix.
+
 ## Who will be affected, and how?
 
 Examine the same activity from four perspectives at each stage. Use these 16 questions for each radar sector.
@@ -291,6 +310,20 @@ Date conceived (if known) · First documented version and source · Review date.
 
 **Whole-study check.** Match the action across stages 00, 02 and 03. Check territory, answer, confidence, objection, scenario branches and all four summaries. List omissions separately even when matrix coverage is complete.
 
+### Why might we be wrong?
+
+Before releasing each sector forecast, answer seven questions. Record evidence or a gap, a test and the implication for the forecast for each. Adapted for ART.IS.YOU from Gazprombank, Technology Foresight 2040, pp. 99–101.
+
+1. Are we too optimistic about timing? Compare earlier delays and identify the assumption anchoring the estimate.
+2. Have we confused popularity with evidence? Separate mentions from independent experiments and seek disconfirming observations.
+3. Which countries, cultures and research traditions are missing? State where this matters and identify local sources to check.
+4. Which weak signals did we discard too early? Group by mechanism, cite sources, try another grouping and explain exclusions. Retain isolated signals for review.
+5. Who could challenge the forecast? Record the strongest objection, response and unresolved dispute. State whether independent review took place. Label hypothetical objections.
+6. What surprise could invalidate the forecast? Remove a key assumption and identify a fallback. A genuine black swan cannot be specified in advance.
+7. What sets the pace for this technology? Separate learning by doing, infrastructure and rule changes. Justify the binding constraint and its effect on timing.
+
+Coverage __/7. List untested assumptions and revise timing or confidence if warranted. Count separately from 4 × 4.
+
 ### Three independent checks
 
 1. **Coverage.** History __/4, matrix and relevance __/16 each, 02 + __/6, 02 × __/10 and __/4, sectors __/8, each 04 − path __/8 and __/4. List unfinished work on the corpus, earlier predictions, alternatives and adoption.
@@ -300,3 +333,5 @@ Date conceived (if known) · First documented version and source · Review date.
 A missing answer without a plan leaves the analysis incomplete. Coverage cannot validate the forecast. Include a linked scientific basis, limitation and novelty status in the public card.
 
 ## ↻ What will we dream of next?
+
+What will people still need if this dream comes true? State the new dream and the next research question.
