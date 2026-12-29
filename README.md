@@ -29,19 +29,16 @@ I investigate how technological systems transform human agency, knowledge, cultu
 
 ---
 
-### ART.IS.YOU · Метод исследования будущего
+### ART.IS.YOU · Метод исследования будущего 4 × 4
 
-Я прослеживаю путь от первых представлений о будущем до технологий, которые меняют повседневную жизнь. Для каждой темы я задаю пять вопросов.
+Начинаю с истории. Как мы это представляли? Затем задаю четыре вопроса с позиций человека, бизнеса, государства и мира.
 
-| Этап | Вопрос |
-|---|---|
-| 00. История | Как мы это представляли? |
-| 01. Мечта | О чём мы мечтаем сейчас? |
-| 02. Возможность | Что мы можем? |
-| 03. Сценарий | Как мы будем жить? |
-| 04. Этика | Мы можем это создать. А стоит ли? |
+- **Мечта.** О чём мы мечтаем?
+- **Возможность.** Что мы можем?
+- **Будущее.** Как мы будем жить?
+- **Этика.** Мы можем это создать. А стоит ли?
 
-На каждом этапе я рассматриваю одно действие с четырёх позиций — человек, бизнес, государство и мир.
+↻ О чём мы будем мечтать дальше?
 
 [Описание метода](https://github.com/julchernysheva/julchernysheva/tree/main/artisyou-foresight) · [Шаблон исследования](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/templates/forecast.md) · [Пример с воображаемой мелодией](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/examples/imagined-melody.md) · [Навык](artisyou-foresight/SKILL.md) · [English](artisyou-foresight/en/README.md)
 

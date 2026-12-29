@@ -6,7 +6,15 @@
 
 **Scope.** Consider an adult musician travelling in Russia. This teaching example uses Russia to compare personal recording with access through public music schools. No school participation is assumed.
 
-## 00. How did we imagine it?
+### Music before the first sound · 2036
+
+**Future scene · hypothesis.** On the subway, a musician mentally repeats a new phrase. That evening the musician opens a sketch saved without making a sound. Before rehearsal, the musician asks which notes the software supplied.
+
+Imagining and performing music could become independent skills. Authorship could become contested at the first sketch.
+
+**Research notes.** Compare an improved recorder, studio reconstruction and portable capture. The last offers the greatest change in independence but has weaker support. This is a research choice, not a likelihood ranking. A possible blind spot is the gap between faithful capture and convincing co-authorship. The forecast corpus is insufficient to establish consensus. Stable signals, portable power and field trials are needed. Demand, funding and access remain open.
+
+## 00. History. How did we imagine it?
 
 How can a musician keep a motif before it slips away? Beethoven wrote musical ideas down in notation. [Beethoven-Haus Bonn](https://internet.beethoven.de/pdf-sonderausstellung/Vom-Manuskript-zur-Interpretation-Brief-Guide.pdf#page=3) describes a sketchbook from summer 1800 and later pocket books for walks. The musician still had to choose the notes.
 
@@ -18,7 +26,7 @@ The performer could shape the sound. One question remained. Could a system recon
 
 **A vision of direct recording.** On 23 September 2011, musician [Scott Troyer](https://scotttroyer.com/2011/09/future-music-debate-beyond-analog-vs-digital/) imagined a composer hearing an orchestra internally and sending the result to a recorder as audio or notation in *Future Music Debate: Beyond Analog vs. Digital*. Beethoven wrote notes himself. Lucier used brain activity to trigger sounds. Troyer imagined the machine transcribing what the composer heard internally. His essay set no deadline and reported no trial.
 
-## 01. What do we dream of today?
+## 01. Dream. What do we dream of?
 
 A musician thinks of a melody while travelling. They can hum it into a voice recorder. What if they cannot sing what they hear in their head?
 
@@ -28,7 +36,7 @@ Troyer imagined hearing an entire orchestra. A traveller might only want to keep
 
 In [Pinegger and colleagues’ study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181584), a professional composer normally used a keyboard and software. The authors judged this familiar method faster than the experimental interface. This is one case. To assess demand in Russia, compare diaries from both groups and ask about recent ideas saved and lost.
 
-## 02. What can we do?
+## 02. Possibility. What can we do?
 
 Today musicians can hum a new motif and save it on a phone. [Apple’s guide](https://support.apple.com/guide/iphone/make-a-recording-iph4d2a39a3b/ios) describes recording musical ideas with Voice Memos. They can also write the notes without singing. Both methods require translating the idea into sound or notation.
 
@@ -69,7 +77,70 @@ No correction or retraction notice appeared in the results reviewed for the thre
 
 **Search vocabulary for the next review.** Planned queries · RU «музыкальное воображение», «запись мелодии из головы», «декодирование воображаемой музыки» · EN “musical imagery”, “record a tune in my head”, “imagined melody decoding”.
 
-## 03. How will we live?
+### 02 + BREAKTHROUGH. Which new technology could change what we can do?
+
+**Candidate technology** — reconstructing an imagined melody from scalp electroencephalography (EEG).
+
+1. **What scientific principle underlies the technology?** A model relates brain signals to changes in pitch. The question is whether scalp recordings can recover the sequence.
+
+2. **What fundamentally new action does it enable?** A musician can hum or write notes today. The proposed advance is to save a newly imagined motif without singing, playing or entering individual notes.
+
+3. **Which experiments support its capabilities?** [Marion and colleagues](https://doi.org/10.3389/fnins.2021.673401) identified assigned excerpts using scalp EEG from 21 participants. [Kwon and colleagues](https://doi.org/10.1523/ENEURO.0289-25.2026) recovered contours of familiar melodies from intracranial recordings in ten participants. Neither tested novel motifs in transit.
+
+4. **Are there working prototypes?** The studies reviewed do not demonstrate a portable prototype completing the whole task. The question remains open.
+
+5. **How mature is the technology?** Individual functions have experimental support. Evidence on integration and testing in motion is insufficient to assign a TRL to the device.
+
+6. **Which barriers remain?** The system must distinguish a novel motif from familiar phrases and movement artefacts. Reconsider if, without a preset library, musicians cannot identify the reconstruction among similar alternatives above chance. Recognition alone cannot establish fidelity to the original idea.
+
+**Four perspectives.** The musician would gain a way to capture a motif silently. Developers still need to demonstrate a complete device. Public music schools would need to check access without new barriers. Independent teams in other countries would need to replicate the result on unfamiliar motifs.
+
+**02 + check · 6/6 questions addressed.** Capturing a novel motif in transit remains unconfirmed. In 02 ×, test whether the sensor and algorithm together can preserve a distinguishable signal in motion.
+
+### 02 × MULTIPLIER. What becomes possible together?
+
+[Sheet 1 · Technology influence matrix](../../references/multiplier/matrix.png) · [Sheet 2 · Influence and dependence](../../references/multiplier/indices.png) · [Transcription and indices](../../references/multiplier/README.md)
+
+**What limits capture?** Saving a new motif without humming requires a signal that distinguishes it from other motifs in motion. IDs follow sheet 1. Transcription dated 29 December 2026.
+
+| Sheet 2 · All domains screened | Group | Out / in | Decision for this case |
+|---|---|---|---|
+| 9 · New materials and nanotechnology | Multipliers | 39 / 33 | Selected. Check skin contact and on-device computing. |
+| 1 · Artificial intelligence | Multipliers | 38 / 33 | Selected. Decode contours from signals. |
+| 8 · Quantum technologies | Multipliers | 32 / 27 | Deferred. No advantage shown for a quantum sensor here. |
+| 10 · Blockchain and DLT | Multipliers | 26 / 23 | Excluded. Saving a personal sketch requires no distributed ledger. |
+| 7 · Internet of Things and connectivity | Balanced platforms | 36 / 35 | Selected. Check sensor data flow. Cloud connectivity is optional. |
+| 3 · Robotics and automation | Balanced platforms | 32 / 33 | Deferred. No robotic performer required. |
+| 4 · Advanced energy | Balanced platforms | 33 / 35 | Selected for use in transit. Power data missing. |
+| 5 · Space technologies | Dependent layer | 29 / 32 | Excluded. No satellite infrastructure required. |
+| 2 · Biotechnology and medicine | Dependent layer | 24 / 30 | Selected. Record brain activity. |
+| 6 · Transport and mobility | Dependent layer | 29 / 37 | Excluded. Travel is the setting. Vehicle control is outside scope. |
+
+| Sheet 1 · Direction | Original Russian label | Score / reverse | Case-specific check |
+|---|---|---|---|
+| 9 → 2 | Нанодоставка · Биоматериалы | 4 / 4 | Test whether electrode materials improve contact in motion. |
+| 9 → 1 | Чипы · Сенсоры · Память | 4 / 5 | Test whether processing can run on the device. |
+| 1 → 2 | Дизайн лекарств · Диагностика | 5 / 3 | Drug design and diagnosis do not establish melody recovery. |
+| 2 → 1 | Биоданные · Базовые модели | 3 / 5 | Test the model on a new motif by the same person. |
+| 7 → 1 | Сенсорные потоки | 5 / 4 | Measure sensor data loss in motion. |
+| 4 → 1 | Питание инфраструктуры | 4 / 4 | Measure battery life separately. The score concerns infrastructure. |
+
+Scores describe whole domains. Do not multiply them or convert them into a probability, timeline or effect size. Separate the mechanism on the sheet from your hypothesis for each link.
+
+**Indirect path.** 9 → 2 → 1. Materials affect biotechnology (4), and biological data feed AI (3). Hypothesis — better electrode contact reduces signal loss and improves contour recovery. Compare two sensors with the same model and movement. Reconsider the proposed benefit if contact improves without more authors recognising their new motifs.
+
+**What has been tested together?** [Marion and colleagues](https://doi.org/10.3389/fnins.2021.673401) used external EEG and an algorithm on assigned excerpts. [Kwon and colleagues](https://doi.org/10.1523/ENEURO.0289-25.2026) recovered contours from intracranial signals. Neither tested the full combination of external sensors, on-device processing and independent power with a new motif in transit. A gain in this task remains unproven.
+
+| Perspective | Opportunity and limit |
+|---|---|
+| Individual | Capture without singing. Compare the share recognised and continued the next day against voice recording. |
+| Business | Offer a standalone recorder. Estimate sensor, processing and power costs. |
+| Government | Consider school lending. Check costs, eligibility and deletion procedures before any pilot. |
+| World | Local processing could reduce cross-border transfers. Compare sensor cost and availability in two countries. |
+
+**02 × check.** Two sheets, 10/10 domains screened, five selected, 4/4 perspectives. Both totals equal 318. Stage 03 depends on stable capture in motion. Test portable use if feasible and the studio scenario otherwise. Stage 04 asks who bears errors and who can delete raw signals. This check is separate from the sixteen questions.
+
+## 03. Future. How will we live?
 
 **Scenario.** A musician turns on a device, imagines a melody and listens to the result. They save the passage they want and delete the original brain signal recording.
 
@@ -91,7 +162,7 @@ No correction or retraction notice appeared in the results reviewed for the thre
 
 If the device does not improve the result, reconsider its value for this task. This example proposes a test and reports no results from it.
 
-## 04. We can create it. But should we?
+## 04. Ethics. We can create it. But should we?
 
 **Immediate consequence.** Musicians could save melodies they struggle to sing. People without access to the device would miss out on this option.
 
@@ -105,29 +176,46 @@ If the device does not improve the result, reconsider its value for this task. T
 
 Authorship remains disputed if the system supplies notes. This review lacks direct testimony from musicians who struggle to sing, performers from different traditions, developers and schools. Their consent and willingness to participate are unknown.
 
-### 5 × 4 check · sector 05.04
+### 04 − IMPACT. Who or what could be harmed?
 
-F = fact and source. I = inference and rationale. H = hypothesis and test. G = gap, question and way to answer it. [00] and [02] refer to sources in those stages.
+**Who or what could be harmed if we never build it?**
+
+Use the same 2036 horizon. In Russia, an adult musician wants to save a motif in transit. Without the device, voice recording and notation remain available and may improve. All effects below are hypotheses to test.
+
+| Perspective | If deployed | If never developed |
+|---|---|---|
+| Individual | Someone who struggles to sing might keep more ideas. A generated suggestion could displace the intended phrase. | Musicians who cannot sing or write notes quickly may keep losing ideas. Compare available methods using diaries. |
+| Business | A service could benefit from locking in archives. Test export and preservation of authorship notes. | Existing tools may retain demand. Developers might miss demand for accessible silent recording. Interview users and test alternatives. |
+| Government | Replacing conventional equipment loans with sensors could reduce choice. Check access without sharing signals. | Schools could fund other methods. Check unmet needs and refusals among students who struggle to sing. |
+| World | Sensors require materials and replacement batteries. Less represented traditions may face extra correction work. | No extra devices are needed. Some motifs could go unrecorded if current tools miss local nuances. Check with performers. |
+
+**Eight questions across both scenarios**
+
+1. Musicians who struggle to sing may gain. Without development, people who favour funding existing tools may benefit.
+2. Deployment could cost access to earlier archives. Without the device, barriers may persist. Loss of an existing capability in the second case is unproven.
+3. Automatic capture could reduce ear training. Without it there is less reason to skip practice. Compare unaided reproduction after several months.
+4. Score editors’ work may change. Manual transcription retains a role without development. Neither scenario establishes job loss.
+5. Compare energy, service life and waste per saved motif for a sensor and an existing phone. The environmental balance is unknown.
+6. A generation later, students could inherit distorted archives or collections missing some works. Ask practitioners to review recordings.
+7. Shared signal copies may be hard to recall. In the other scenario, forgotten motifs may be lost forever. Whether the device would save them is unknown.
+8. With deployment, the operator could verify deletion and portability and the maker could take batteries back. Without it, schools and musicians could test alternatives. These are proposed roles.
+
+**Decision condition.** Before a pilot, test export, deletion and offline operation with test data. Preserve conventional options and allow appeals to the organiser if access is lost. Stop the trial if signals are shared without consent. Without development, check whether an accessible alternative reduces lost motifs.
+
+**04 − IMPACT coverage.** Deployment — 8/8 and 4/4. No development — 8/8 and 4/4. Resource measurements, long-term skill data and direct musician feedback are missing. We cannot yet rank the scenarios by harm.
+
+### 4 × 4 check · sector 05.04
+
+F = fact, H = hypothesis, G = gap. [02] refers to the sources in stage 02.
 
 | Stage | Individual | Business | Government | World |
-|---|---|---|---|---|
-| 00. History | F · Beethoven kept ideas in notation [00]. | G · Who paid for manuscript paper? Check accounts and correspondence. | G · Which public rules affected access to manuscript paper in Vienna around 1800? Check trade regulations. | G · How did travellers preserve motifs across countries? Compare dated manuscripts and diaries. |
-| 01. Dream | H · Singing a motif is difficult. Check musicians’ diaries. | G · Which requests go unmet? Review recorder support tickets. | G · Do adults who struggle to sing need access to non-vocal recording through public music schools? Compare requests and user interviews. | G · In which traditions do musicians want to retain pitch details lost in notation? Compare interviews and recordings. |
-| 02. Possibility | F · Musicians can hum a motif and save it on a phone [02]. | G · Which developers have tested capturing novel motifs with external sensors? Request their test protocols. | G · Who can use public school equipment to capture motifs? Check access policies and fees. | G · Where has Kwon’s contour result been independently replicated using the same criterion? Compare protocols and samples across countries. |
-| 03. Scenario | H · During journeys musicians will save more motifs they can continue a day later. Compare with voice recording. | H · Local processing costs more. Compare estimates. | G · Would public music schools need a new consent procedure to store signals? Compare education authority guidance before and after a pilot. | H · Moving the service to a country with stricter data transfer rules may require local processing. Compare the same recording workflow under both countries’ rules. |
-| 04. Ethics | H · Opting out could block access. Test the opt-out route. | G · Who pays for a leak? Review the contract. | G · Where can users appeal a deletion refusal? Check local procedures. | H · Musicians whose traditions are well represented in training data may save time while others spend longer correcting errors. Compare time saved against voice recording and correction time across groups. |
+| --- | --- | --- | --- | --- |
+| 01. Dream | H · I want to save a motif without humming. Check diaries. | G · Who struggles with voice input? Review musicians’ requests. | G · Is public access to silent recording needed? Survey students and teachers. | G · How do performers’ goals differ across traditions? Compare interviews. |
+| 02. Possibility | F · I can hum into a phone [02]. | H · A studio sketch tool may be feasible. Test on novel motifs. | G · Which schools can supply equipment? Check policies and budgets. | F · A study identified assigned melodies using scalp EEG [02]. |
+| 03. Future | H · I could save ideas silently in transit. Compare with voice notes. | H · Editors may flag notes added by models. Observe editing sessions. | H · Schools could lend devices. Track access and queues in a pilot. | H · Musicians across borders could share sketches without raw signals. Test format portability. |
+| 04. Ethics | H · I may mistake a suggestion for my own motif. Compare blindly. | G · Who is accountable for retained copies? Check contracts and deletion. | G · How can schools protect students who opt out? Check alternative access. | H · Some traditions may require more editing. Compare time across groups. |
 
-**Coverage — 20/20.** 2 facts, 0 inferences, 6 hypotheses and 12 gaps. Both facts concern existing recording practices. Neither proves the forecast.
-
-**Relevance self-check — 20/20.** Each entry addresses its question or identifies a gap and a way to investigate it. The score measures alignment only.
-
-- 00 · 4/4. Beethoven’s notebooks establish a past practice. Funding, rules and regional comparisons concern that practice. Troyer supplies the vision of direct capture.
-- 01 · 4/4. Difficulty singing is a hypothesis. Unmet demand, public access and differences across traditions require separate interviews.
-- 02 · 4/4. A phone is available now. Developer tests, school access and independent replication require separate checks. Replicating Kwon would test contour recovery only.
-- 03 · 4/4. The outcomes are ideas saved in transit, processing costs, public school consent procedures and changes when moving between countries.
-- 04 · 4/4. Opting out, compensation, appeal and unequal correction time each have a separate test.
-
-**Study status.** Demand, technical feasibility in transit and comparative benefit remain open. No field trial is reported.
+Coverage and relevance 16/16. Two facts, no inferences, eight hypotheses and six gaps. Capturing a novel motif remains unproven.
 
 ### Who will be affected, and how?
 
@@ -161,6 +249,8 @@ A possible conflict arises if musicians need low-cost offline recording while de
 | 2026-12-29 | [Troyer](https://scotttroyer.com/2011/09/future-music-debate-beyond-analog-vs-digital/), [Pinegger](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181584), [Marion](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.673401/full) | Clarify scope. The vision has no deadline and laboratory tasks differ from capturing a novel motif. | When an independent study compares the device with voice recording in transit |
 
 **Next cycle.** Suppose musicians can already save a motif on the move. They now want to convey how the phrase should sound to another performer.
+
+### ↻ What will we dream of next?
 
 **A new dream.** Could another musician use that sketch to reproduce the intended accents and pauses without spoken directions?
 

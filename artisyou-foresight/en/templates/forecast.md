@@ -12,21 +12,33 @@ How does the person do this today?
 - Territory and reason for selection · review horizon · adoption date if supported.
 - Strongest objection · what test could resolve it?
 
-## 00. How did we imagine it?
+## Public forecast card
+
+Title · horizon and status · change · mechanism · blind spot · everyday scene · cultural shift · cost · revision trigger · next dream.
+
+## Research notes
+
+Forecast corpus and consensus · past misses · competing hypotheses · selection criteria · adoption path, demand, funding, infrastructure and policy.
+
+Historical context 00. How did people act, who paid, which rules applied and how did practices vary? Keep these observations outside the 16 answers.
+
+## 00. History. How did we imagine it?
 
 - Which work or project explored this idea? Identify the creator, date, scene and source.
 - What has become possible? What remains an idea?
 
 How did people achieve the same outcome before? Which historical example shows only a related capability?
 
-## 01. What do we dream of today?
+## 01. Dream. What do we dream of?
 
 - Who wants to solve this problem today? Why?
 - What evidence supports this need?
 - How does it differ from the original idea?
 - What remains an assumption?
 
-## 02. What can we do?
+Why? Which need drives the dream? Could another approach meet it?
+
+## 02. Possibility. What can we do?
 
 Which search terms did you use?
 
@@ -43,7 +55,64 @@ Search log by language · technical term / everyday term / synonyms / completed 
 
 What can a person do independently today? Distinguish current practice from a laboratory result.
 
-## 03. How will we live?
+### 02 + BREAKTHROUGH. Which new technology could change what we can do?
+
+Action · current method · constraint · candidate technology · review date
+
+| Question | What to record | Answer and evidence or gap |
+|---|---|---|
+| 1. What scientific principle underlies the technology? | Principle and mechanism | |
+| 2. What fundamentally new action does it enable? | Current method → new capability for the same person | |
+| 3. Which experiments support its capabilities? | Primary source, conditions, sample, comparison, result and limit | |
+| 4. Are there working prototypes? | Demonstrated function and setting | |
+| 5. How mature is the technology? | Stage of development. Give the TRL scale and rationale or explain why no rating is possible | |
+| 6. Which barriers remain? | Key constraint, test and result that would change the hypothesis | |
+
+Separate demonstrated results from expected capabilities. Cite evidence for each finding or identify the gap. If a breakthrough remains unconfirmed, say so. Carry the remaining constraint into 02 ×.
+
+**Link to stage 02.** Individual · independent action __. Business · tested capability __. Government · access __. World · replication __.
+
+Reviewed __/6. Demonstrated __. Hypothesis __. Check in 02 × __. Count separately from the sixteen questions.
+
+### 02 × MULTIPLIER. What becomes possible together?
+
+[Sheet 1 · Technology influence matrix](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/references/multiplier/matrix.png) · [Sheet 2 · Influence and dependence](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/references/multiplier/indices.png) · [Transcription and indices](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/references/multiplier/README.md)
+
+Reopen both sheets for each sector. Record the version and limits.
+
+Action · previous method · constraint · expected change
+
+| Domain | Include, defer or exclude and why | Group · out / in |
+|---|---|---|
+| 1 · Artificial intelligence | | |
+| 2 · Biotechnology and medicine | | |
+| 3 · Robotics and automation | | |
+| 4 · Advanced energy | | |
+| 5 · Space technologies | | |
+| 6 · Transport and mobility | | |
+| 7 · Internet of Things and connectivity | | |
+| 8 · Quantum technologies | | |
+| 9 · New materials and nanotechnology | | |
+| 10 · Blockchain and DLT | | |
+
+| Row → column | Sheet 1 label | Score / reverse | Hypothesis and primary source |
+|---|---|---|---|
+| | | | |
+
+Indirect path by link · joint and separate evidence · critical dependency · metric and revision criterion
+
+Scores describe whole domains. Do not multiply them or convert them into a probability, timeline or effect size. Separate the mechanism on the sheet from your hypothesis for each link.
+
+| Perspective | 02 × question | Answer and basis |
+|---|---|---|
+| Individual | What could I do with these technologies together that I cannot do today? | |
+| Business | Which products, services and production methods could emerge? | |
+| Government | What infrastructure, rules and public investment would joint use require? | |
+| World | How would dependencies between countries and access to new capabilities change? | |
+
+Checked __/10 domains and __/4 perspectives. Sheets and sums verified __. Send two scenarios to 03 __. Send risk and affected group to 04 __. Score separately from 16/16.
+
+## 03. Future. How will we live?
 
 - What will the person be able to do? Under what conditions?
 - When might this become possible? What supports that date?
@@ -51,7 +120,9 @@ What can a person do independently today? Distinguish current practice from a la
 - Which alternative will you use for comparison?
 - What will you measure? What result would lead you to revise the forecast?
 
-**Original forecast · date and version.** By [date], a person will be able to [act] if [condition]. Compare [metric] across the new and current methods. Revise if [outcome].
+**Forecast · date and version.** Today [who can do what, with what limit]. By [date], [who] could [change] if [condition].
+
+**Test.** Compare [metric] across methods. Revise if [outcome].
 
 Test plan · participants, matched tasks, procedure and unit. Record actual results separately.
 
@@ -62,7 +133,7 @@ Describe two paths if consequences differ. Explain if one is sufficient.
 | Main | | | | |
 | Alternative | | | | |
 
-## 04. We can create it. But should we?
+## 04. Ethics. We can create it. But should we?
 
 **Ethics**
 
@@ -80,19 +151,52 @@ Describe two paths if consequences differ. Explain if one is sufficient.
 |---|---|---|---|
 | | | | |
 
-**A new dream.** What will people still need if the forecast comes true?
+### 04 − IMPACT. Who or what could be harmed?
+
+**Who or what could be harmed if we never build it?**
+
+Compare two futures for the same people, territory and time horizon. In one, the technology enters use. In the other, it is never developed and existing alternatives can still improve. Separately consider someone who opts out after deployment and people who had no say in the decision.
+
+1. Who gains an advantage?
+2. Who could lose an opportunity they previously had?
+3. Which human abilities might weaken?
+4. Which occupations, knowledge and cultural practices might disappear?
+5. What happens to nature and resources?
+6. Who will face the consequences a generation later?
+7. Which losses could be irreversible?
+8. Who will be responsible for remedying the harm?
+
+| Perspective | What could be harmed |
+|---|---|
+| Individual | Freedom of choice, health, memory, independence, identity |
+| Business | Occupations, skills, authorship, competition |
+| Government | Civil rights, access to benefits, public trust |
+| World | Ecosystems, cultural diversity, resources, future generations |
+
+For each material risk, identify who is affected, warning signs, who can prevent or mitigate harm, and how to verify the response. Separate observed harm from hypotheses. Assess any missed benefit against available alternatives. Leave unsupported claims open.
+
+| Perspective | With deployment — who loses what and why | Without development — who loses what and why | Evidence or gap |
+|---|---|---|---|
+| Individual | | | |
+| Business | | | |
+| Government | | | |
+| World | | | |
+
+Answer questions 1–8 for each scenario. Cover immediate and generational effects, irreversible losses, opting out, appeals and missing voices. Use the risk table above for mitigations.
+
+Deployment __/8 questions, __/4 perspectives. No development __/8 questions, __/4 perspectives. Gaps __. Conditions for use __. Stop if __. Count separately from 4 × 4 and 02 ×.
+
 
 ## Who will be affected, and how?
 
-Examine the same activity from four perspectives at each stage. Use these 20 questions for each radar sector.
+Examine the same activity from four perspectives at each stage. Use these 16 questions for each radar sector.
 
 | Stage | Individual | Business | Government | World |
 |---|---|---|---|---|
-| 00. History | How did people do this before? | Who paid for the work? | Which rules applied? | How did local practices differ? |
-| 01. Dream | What do people need today? | Which demand remains unmet? | What public need should be considered? | Where do people want a different outcome? |
-| 02. Possibility | What can a person do independently? | What have companies built and tested? | Which conditions enable access? | Where has the result been replicated? |
-| 03. Scenario | How will daily life change? | How will contracts, labour and costs change? | How will services and rules change? | What happens when another country adopts the practice? |
-| 04. Ethics | What do I lose if I opt out? | Who is accountable and pays for harm? | Where can people appeal? | How are benefits and risks shared across communities? |
+| 01. Dream | What do I want? | What do people need? | What does society need? | What does humanity dream of? |
+| 02. Possibility | What can I do? | What can we create? | What conditions can we provide? | What becomes possible? |
+| 03. Future | How will I live? | How will we work? | How will society change? | What will the world be like? |
+| 04. Ethics | What will I lose? | What are we responsible for? | Whom must we protect? | What price will we pay? |
 
 ### Sector answers · [ID]
 
@@ -100,10 +204,9 @@ F = fact and source. I = inference and rationale. H = hypothesis and test. G = g
 
 | Stage | Individual | Business | Government | World |
 |---|---|---|---|---|
-| 00. History | … | … | … | … |
 | 01. Dream | … | … | … | … |
 | 02. Possibility | … | … | … | … |
-| 03. Scenario | … | … | … | … |
+| 03. Future | … | … | … | … |
 | 04. Ethics | … | … | … | … |
 
 Repeat for every sector. Summarise each of the four perspectives below.
@@ -125,16 +228,18 @@ Keep the original forecast. Add one row for each review.
 |---|---|---|---|
 | | | | |
 
-**Check each sector.** Four perspectives per stage and five stages per perspective. Exclude blanks, prompts and duplicates. Below 20, list missing coordinates and mark incomplete. Check terminology, evidence, forecast, test, mitigations, log and next question.
+**Check each sector.** Four perspectives per stage and four stages per perspective. Exclude blanks, prompts and duplicates. Below 16, list missing coordinates and mark incomplete. Check terminology, evidence, forecast, test, mitigations, log and next question.
 
-Coverage __/20 · F __ · I __ · H __ · G __ · Missing cells __
+Coverage __/16 · F __ · I __ · H __ · G __ · Missing cells __
 
 **Meaning check.** Match each answer to its stage and perspective. Keep the action constant and distinguish stakeholders’ interests. For government, identify a public rule, service or power. For the world, examine transfer to another country at stage 03 and who benefits and bears risk at stage 04. One source may support distinct answers. Count a repeated claim only once.
 
-Score coverage and relevance separately. Identify the stage, perspective and reason for each mismatch. Revise the answer or specify a gap and a way to investigate it. Recount both scores. The assessment is incomplete if either score is below 20/20. A relevant gap with a verification plan counts as addressed but remains an evidence gap.
+Score coverage and relevance separately. Identify the stage, perspective and reason for each mismatch. Revise the answer or specify a gap and a way to investigate it. Recount both scores. The assessment is incomplete if either score is below 16/16. A relevant gap with a verification plan counts as addressed but remains an evidence gap.
 
-Relevance __/20 · Stage and perspective / error / correction / remaining gaps.
+Relevance __/16 · Stage and perspective / error / correction / remaining gaps.
 
 Date conceived (if known) · First documented version and source · Review date.
 
 **Whole-study check.** Match the action across stages 00, 02 and 03. Check territory, answer, confidence, objection, scenario branches and all four summaries. List omissions separately even when matrix coverage is complete.
+
+## ↻ What will we dream of next?
