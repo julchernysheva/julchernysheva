@@ -19,9 +19,11 @@
 
 ---
 
-## Julia Chernysheva
+## Юлия Чернышева · Julia Chernysheva
 
 **Creative R&D Director / Researcher**
+
+Я исследую, как технологии меняют культуру, авторство и способность человека принимать самостоятельные решения. [Обо мне на ART.IS.YOU](https://artisyou.ru/about/)
 
 I investigate how technological systems transform human agency, knowledge, culture, and authorship. My practice brings together cultural research, editorial thinking, and experimental digital systems.
 
@@ -45,15 +47,15 @@ I investigate how technological systems transform human agency, knowledge, cultu
 
 ---
 
-### Selected research
+### Избранные исследования · Selected research
 
 **01 / [ART.IS.YOU](https://artisyou.ru/)**  
 An independent research practice at the intersection of technology and culture.
 
-**02 / [BOGOBOT](https://github.com/julchernysheva/bogobot)**  
+**02 / [Богобот · BOGOBOT](https://github.com/julchernysheva/bogobot)**<br>
 Artistic research into how non-human intelligence changes the boundaries of human agency.
 
-**03 / [RUSSIAN INTELLECT](https://github.com/julchernysheva/russian-intellect)**  
+**03 / [Генеалогия российского интеллекта · RUSSIAN INTELLECT](https://github.com/julchernysheva/russian-intellect)**<br>
 A research map of people, technologies, and scientific lineages shaping computational culture.
 
 ---
