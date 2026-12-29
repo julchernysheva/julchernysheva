@@ -37,7 +37,7 @@ I investigate how technological systems transform human agency, knowledge, cultu
 | 01. Мечта | О чём мы мечтаем сейчас? |
 | 02. Возможность | Что мы можем? |
 | 03. Сценарий | Как мы будем жить? |
-| 04. Этика | К чему это приведёт? |
+| 04. Этика | Мы можем это создать. А стоит ли? |
 
 [Описание метода](https://github.com/julchernysheva/julchernysheva/tree/main/artisyou-foresight) · [Шаблон исследования](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/templates/forecast.md) · [Пример с воображаемой мелодией](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/examples/imagined-melody.md)
 
