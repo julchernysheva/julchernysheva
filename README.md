@@ -39,7 +39,9 @@ I investigate how technological systems transform human agency, knowledge, cultu
 | 03. Сценарий | Как мы будем жить? |
 | 04. Этика | Мы можем это создать. А стоит ли? |
 
-[Описание метода](https://github.com/julchernysheva/julchernysheva/tree/main/artisyou-foresight) · [Шаблон исследования](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/templates/forecast.md) · [Пример с воображаемой мелодией](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/examples/imagined-melody.md)
+На каждом этапе я рассматриваю одно действие с четырёх позиций — человек, бизнес, государство и мир.
+
+[Описание метода](https://github.com/julchernysheva/julchernysheva/tree/main/artisyou-foresight) · [Шаблон исследования](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/templates/forecast.md) · [Пример с воображаемой мелодией](https://github.com/julchernysheva/julchernysheva/blob/main/artisyou-foresight/examples/imagined-melody.md) · [Навык](artisyou-foresight/SKILL.md) · [English](artisyou-foresight/en/README.md)
 
 ---
 
